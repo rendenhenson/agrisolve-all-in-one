@@ -1,0 +1,11 @@
+# unzip the file you downloaded from ChatGPT
+unzip AgriSolve-AllInOne.zip
+cd AgriSolve-AllInOne
+
+# initialize Git and push it
+git init
+git add .
+git commit -m "Initial AgriSolve all-in-one deploy"
+git branch -M main
+git remote add origin https://github.com/YOUR_USERNAME/agrisolve-all-in-one.git
+git push -u origin main
